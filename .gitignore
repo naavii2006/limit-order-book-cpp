@@ -1,0 +1,21 @@
+# --- Build Outputs ---
+# The executable file created when you compile your main.cpp
+matching_engine
+*.exe
+*.out
+
+# Object files (intermediary files created during compilation)
+*.o
+*.obj
+
+# --- IDE/Editor Folders ---
+# VS Code configuration files
+.vscode/
+# JetBrains (CLion/IntelliJ) configuration files
+.idea/
+
+# --- Operating System Files ---
+# Temporary files created by macOS
+.DS_Store
+# Windows system files
+Thumbs.db
